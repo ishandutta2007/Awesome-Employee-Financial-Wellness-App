@@ -1,12 +1,27 @@
-# Awesome Employee Financial Wellness App 🌟
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Employee Financial Wellness App Banner" width="100%" />
+</p>
 
-> Top Employee Financial Wellness Apps (SaaS & Open-Source) 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Financial-Wellness-App/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Financial-Wellness-App?style=flat-square&color=gold" alt="Repo Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-A curated list of top Employee Financial Wellness platforms, Earned Wage Access (EWA) apps, and their open-source equivalents for budgeting, personal finance, and payroll management.
+# 💸 Awesome Employee Financial Wellness App 🌟
+
+> **Top Employee Financial Wellness Apps (SaaS & Open-Source)** — A comprehensive, SEO-friendly directory of **Earned Wage Access (EWA)** platforms, **on-demand pay** apps, **paycards**, and **open-source personal finance, budgeting, and payroll software**. 🌟 *Star if you like it!* 🌟
 
 ---
 
-## SaaS / Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **Employee Financial Wellness & Earned Wage Access (EWA)** market is estimated at **$4.5B–$6.5B+ annually** (and growing rapidly at ~15–20% CAGR) as employers adopt on-demand pay, financial counseling, and fee-free banking to reduce turnover and improve workforce retention. The sector is **moderately fragmented** rather than winner-take-all: massive payroll incumbents (like ADP and Gusto) and neobanks (like Chime) compete alongside specialized EWA leaders (DailyPay, Payactiv, EarnIn, Branch, Rain, Clair) and retail-backed ecosystems (Walmart's ONE@Work).
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 Sorted by **Company Size (Valuation / Revenue)** in descending order.
 
@@ -25,17 +40,40 @@ Sorted by **Company Size (Valuation / Revenue)** in descending order.
 
 ---
 
-## Open-Source
+## 🔓 Open-Source
 
-Open-source alternatives for personal finance, budgeting, expense tracking, and payroll/HR management.
+Open-source alternatives for **personal finance, envelope budgeting, wealth tracking, plain-text accounting, and HR/payroll management**. Sorted by **GitHub Stars** in descending order.
 
 | Project | Description | License | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | Self-hosted personal finances manager with double-entry bookkeeping, budgets, and reports. | AGPL-3.0 | PHP / Laravel |
-| **[Actual Budget](https://github.com/actualbudget/actual)** | Local-first personal finance and envelope-budgeting app with bank sync support. | MIT | TypeScript / React / Node.js |
-| **[Maybe Finance](https://github.com/maybe-finance/maybe)** | Open-source personal finance and wealth management OS for tracking net worth and budgets. | AGPL-3.0 | Ruby on Rails |
-| **[Ghostfolio](https://github.com/ghostfolio/ghostfolio)** | Open-source wealth management software to track assets, stocks, ETFs, and net worth. | AGPL-3.0 | TypeScript / Angular / NestJS |
-| **[Paisa](https://github.com/ananthakumaran/paisa)** | Personal finance manager built on plain text accounting (Ledger) with rich visualizations. | AGPL-3.0 | Go / TypeScript |
-| **[Akaunting](https://github.com/akaunting/akaunting)** | Open-source online accounting and payroll-capable software for small businesses. | GPL-3.0 | PHP / Laravel |
-| **[ERPNext](https://github.com/frappe/erpnext)** | Full-featured open-source ERP including HR, payroll, expense claims, and accounting. | GPL-3.0 | Python / Frappe |
-| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** | Open-source invoicing, expenses, and time-tracking platform for freelancers and teams. | Elastic-2.0 | PHP / Laravel / Flutter |
+| **[Maybe Finance](https://github.com/maybe-finance/maybe)** [![GitHub Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) | Open-source personal finance and wealth management OS for tracking net worth, cash flow, and budgets. | AGPL-3.0 | Ruby on Rails |
+| **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Full-featured open-source ERP including HR, payroll, expense claims, and accounting. | GPL-3.0 | Python / Frappe |
+| **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | Local-first personal finance and envelope-budgeting app with bank sync support. | MIT | TypeScript / React / Node.js |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | Self-hosted personal finances manager with double-entry bookkeeping, budgets, and reports. | AGPL-3.0 | PHP / Laravel |
+| **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) | Open-source invoicing, expenses, and time-tracking platform for freelancers and teams. | Elastic-2.0 | PHP / Laravel / Flutter |
+| **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | Open-source online accounting and payroll-capable software for small businesses. | GPL-3.0 | PHP / Laravel |
+| **[Ghostfolio](https://github.com/ghostfolio/ghostfolio)** [![GitHub Stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers) | Open-source wealth management software to track assets, stocks, ETFs, and net worth. | AGPL-3.0 | TypeScript / Angular / NestJS |
+| **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | Modern open-source HR and payroll software with employee self-service, advances, and expense claims. | GPL-3.0 | Python / Vue.js |
+| **[Beancount](https://github.com/beancount/beancount)** [![GitHub Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Double-entry bookkeeping computer language and plain-text accounting tool. | GPL-2.0 | Python |
+| **[hledger](https://github.com/simonmichael/hledger)** [![GitHub Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Cross-platform plain-text accounting tool for tracking money, time, and investments. | GPL-3.0 | Haskell |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | Personal and small-business double-entry financial-accounting software. | GPL-2.0+ | C / C++ |
+| **[Paisa](https://github.com/ananthakumaran/paisa)** [![GitHub Stars](https://img.shields.io/github/stars/ananthakumaran/paisa?style=social&color=white)](https://github.com/ananthakumaran/paisa/stargazers) | Personal finance manager built on plain text accounting (Ledger) with rich visualizations. | AGPL-3.0 | Go / TypeScript |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Financial-Wellness-App&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Financial-Wellness-App&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Employee Financial Wellness App**! 🙏
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new open-source financial wellness tools
+- 📢 **Sharing** it with your team, HR, or developer community
+
+☕ **Buy me a coffee / Sponsor my work:** [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
